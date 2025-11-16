@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learn Anything AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: 'hsl(0, 0%, 9%)', // Black
+              'primary-focus': 'hsl(0, 0%, 25%)',
+              'primary-content': 'hsl(0, 0%, 98%)', // Off-white
+              secondary: 'hsl(0, 0%, 50%)', // Medium Gray
+              'secondary-focus': 'hsl(0, 0%, 60%)',
+              'secondary-content': 'hsl(0, 0%, 9%)', // Black
+              neutral: 'hsl(0, 0%, 20%)',
+              'neutral-focus': 'hsl(0, 0%, 15%)',
+              'neutral-content': 'hsl(0, 0%, 98%)',
+              base: {
+                100: 'hsl(0, 0%, 98%)', // Page background (Off-white)
+                200: 'hsl(0, 0%, 94%)', // Subtle background
+                300: 'hsl(0, 0%, 60%)', // Muted text
+                content: 'hsl(0, 0%, 10%)', // Main text color (Dark charcoal)
+              },
+              white: 'hsl(0, 0%, 100%)',
+            },
+            borderRadius: {
+              'lg': '0.75rem',
+              'xl': '1rem',
+              '2xl': '1.25rem',
+            },
+            boxShadow: {
+              'subtle': '0 4px 12px rgba(0,0,0,0.05)',
+              'medium': '0 8px 30px rgba(0,0,0,0.1)',
+            },
+            transitionTimingFunction: {
+              'smooth': 'cubic-bezier(0.4, 0, 0.2, 1)',
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-out forwards',
+              'slide-in-up': 'slideInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards',
+              'pulse-dot': 'pulseDot 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: 0 },
+                '100%': { opacity: 1 },
+              },
+              slideInUp: {
+                '0%': { opacity: 0, transform: 'translateY(24px)' },
+                '100%': { opacity: 1, transform: 'translateY(0)' },
+              },
+               pulseDot: {
+                  '0%, 100%': { opacity: 1 },
+                  '50%': { opacity: 0.5 },
+              },
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body style="font-family: 'Inter', sans-serif;" class="bg-base-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
